@@ -5,12 +5,11 @@
 //  Created by Edwin Yael Jimenez Serrano on 11/06/26.
 //
 
-import SwiftData
 import SwiftUI
 
 struct AgregarView: View {
-    @Environment(\.modelContext) private var modelContext
-    @State private var viewModel = AgregarViewModel()
+    @EnvironmentObject private var persistencia: PersistenciaManager
+    @StateObject private var viewModel = AgregarViewModel()
 
     var body: some View {
         NavigationStack {
@@ -61,12 +60,12 @@ struct AgregarView: View {
 
     private func guardar() {
         guard let transaccion = viewModel.crearTransaccion() else { return }
-        modelContext.insert(transaccion)
+        persistencia.agregar(transaccion)
         viewModel.mostrarConfirmacion = true
     }
 }
 
 #Preview {
     AgregarView()
-        .modelContainer(for: Transaccion.self, inMemory: true)
+        .environmentObject(PersistenciaManager())
 }

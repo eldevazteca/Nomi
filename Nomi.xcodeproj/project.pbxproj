@@ -6,11 +6,6 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXFileReference section */
-		A0C6E5232FDB690900AB6E07 /* Nomi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nomi.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		B2970729DC364167B56558AEAF80FAF7 /* NomiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NomiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-/* End PBXFileReference section */
-
 /* Begin PBXContainerItemProxy section */
 		42530270B3E5453B94C185E0D73810B5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,20 +16,32 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXFileReference section */
+		A0C6E5232FDB690900AB6E07 /* Nomi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nomi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2970729DC364167B56558AEAF80FAF7 /* NomiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NomiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		24A3CDFD38284328B5B661F479D0F173 /* NomiTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NomiTests;
+			sourceTree = "<group>";
+		};
 		A0C6E5252FDB690900AB6E07 /* Nomi */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Nomi;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
-		24A3CDFD38284328B5B661F479D0F173 /* NomiTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = NomiTests;
-			sourceTree = "<group>";
-		};
 
 /* Begin PBXFrameworksBuildPhase section */
+		2FB5427D009341FD83DBC2179034EADD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A0C6E5202FDB690900AB6E07 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -43,15 +50,16 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
-		2FB5427D009341FD83DBC2179034EADD /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 
 /* Begin PBXGroup section */
+		9B88EA1B83D444BAB7C1CD299EAFAB22 /* NomiTests */ = {
+			isa = PBXGroup;
+			children = (
+				24A3CDFD38284328B5B661F479D0F173 /* NomiTests */,
+			);
+			name = NomiTests;
+			sourceTree = "<group>";
+		};
 		A0C6E51A2FDB690900AB6E07 = {
 			isa = PBXGroup;
 			children = (
@@ -70,41 +78,9 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		9B88EA1B83D444BAB7C1CD299EAFAB22 /* NomiTests */ = {
-			isa = PBXGroup;
-			children = (
-				24A3CDFD38284328B5B661F479D0F173 /* NomiTests */,
-			);
-			name = NomiTests;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A0C6E5222FDB690900AB6E07 /* Nomi */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = A0C6E5302FDB690A00AB6E07 /* Build configuration list for PBXNativeTarget "Nomi" */;
-			buildPhases = (
-				A0C6E51F2FDB690900AB6E07 /* Sources */,
-				A0C6E5202FDB690900AB6E07 /* Frameworks */,
-				A0C6E5212FDB690900AB6E07 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				A0C6E5252FDB690900AB6E07 /* Nomi */,
-			);
-			name = Nomi;
-			packageProductDependencies = (
-			);
-			productName = Nomi;
-			productReference = A0C6E5232FDB690900AB6E07 /* Nomi.app */;
-			productType = "com.apple.product-type.application";
-		};
-/* End PBXNativeTarget section */
-
 		8F892CD873E640EEAD2273D802811E03 /* NomiTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = BBD760216155458DACBA39450248485E /* Build configuration list for PBXNativeTarget "NomiTests" */;
@@ -128,6 +104,29 @@
 			productReference = B2970729DC364167B56558AEAF80FAF7 /* NomiTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		A0C6E5222FDB690900AB6E07 /* Nomi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0C6E5302FDB690A00AB6E07 /* Build configuration list for PBXNativeTarget "Nomi" */;
+			buildPhases = (
+				A0C6E51F2FDB690900AB6E07 /* Sources */,
+				A0C6E5202FDB690900AB6E07 /* Frameworks */,
+				A0C6E5212FDB690900AB6E07 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A0C6E5252FDB690900AB6E07 /* Nomi */,
+			);
+			name = Nomi;
+			packageProductDependencies = (
+			);
+			productName = Nomi;
+			productReference = A0C6E5232FDB690900AB6E07 /* Nomi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
 		A0C6E51B2FDB690900AB6E07 /* Project object */ = {
@@ -163,6 +162,13 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		22609A5D32254BA98EDF24AC76D080FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A0C6E5212FDB690900AB6E07 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -171,22 +177,15 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-		22609A5D32254BA98EDF24AC76D080FC /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
+
+/* Begin PBXSourcesBuildPhase section */
+		1C5BCD246B494FA3A3FB86238A8BD376 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-/* Begin PBXTargetDependency section */
-		4C9AA2ECB2504D24A4CA70307A6883BE /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = A0C6E5222FDB690900AB6E07 /* Nomi */;
-			targetProxy = 42530270B3E5453B94C185E0D73810B5 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
-/* Begin PBXSourcesBuildPhase section */
 		A0C6E51F2FDB690900AB6E07 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -195,15 +194,36 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-		1C5BCD246B494FA3A3FB86238A8BD376 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
+
+/* Begin PBXTargetDependency section */
+		4C9AA2ECB2504D24A4CA70307A6883BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A0C6E5222FDB690900AB6E07 /* Nomi */;
+			targetProxy = 42530270B3E5453B94C185E0D73810B5 /* PBXContainerItemProxy */;
 		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		11907ACAB61D4E17A000A9F07F199BA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZPLPK3B62H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eldevazteca.NomiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nomi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nomi";
+			};
+			name = Debug;
+		};
 		A0C6E52E2FDB690A00AB6E07 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -257,7 +277,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -315,7 +335,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -340,6 +360,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -372,6 +393,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -389,27 +411,6 @@
 			};
 			name = Release;
 		};
-/* End XCBuildConfiguration section */
-		11907ACAB61D4E17A000A9F07F199BA9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = ZPLPK3B62H;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.eldevazteca.NomiTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nomi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nomi";
-			};
-			name = Debug;
-		};
 		E93EC93A50CF41B2A258EC82902B5456 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -418,7 +419,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = ZPLPK3B62H;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldevazteca.NomiTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -430,6 +431,7 @@
 			};
 			name = Release;
 		};
+/* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
 		A0C6E51E2FDB690900AB6E07 /* Build configuration list for PBXProject "Nomi" */ = {
@@ -450,7 +452,6 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-/* End XCConfigurationList section */
 		BBD760216155458DACBA39450248485E /* Build configuration list for PBXNativeTarget "NomiTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -460,6 +461,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+/* End XCConfigurationList section */
 	};
 	rootObject = A0C6E51B2FDB690900AB6E07 /* Project object */;
 }

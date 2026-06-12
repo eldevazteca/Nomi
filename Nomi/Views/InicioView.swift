@@ -7,14 +7,13 @@
 //
 
 import Charts
-import SwiftData
 import SwiftUI
 
 struct InicioView: View {
-    @Query private var transacciones: [Transaccion]
+    @EnvironmentObject private var persistencia: PersistenciaManager
 
     private var viewModel: InicioViewModel {
-        InicioViewModel(transacciones: transacciones)
+        InicioViewModel(transacciones: persistencia.transacciones)
     }
 
     var body: some View {
@@ -56,13 +55,22 @@ struct InicioView: View {
                                 .padding(.horizontal, 4)
 
                             Chart(viewModel.gastosPorCategoria, id: \.categoria) { item in
-                                SectorMark(
-                                    angle: .value("Total", item.total),
-                                    innerRadius: .ratio(0.55),
-                                    angularInset: 2
-                                )
-                                .foregroundStyle(by: .value("Categoría", item.categoria.rawValue))
-                                .cornerRadius(4)
+                                if #available(iOS 17, *) {
+                                    SectorMark(
+                                        angle: .value("Total", item.total),
+                                        innerRadius: .ratio(0.55),
+                                        angularInset: 2
+                                    )
+                                    .foregroundStyle(by: .value("Categoría", item.categoria.rawValue))
+                                    .cornerRadius(4)
+                                } else {
+                                    BarMark(
+                                        x: .value("Total", item.total),
+                                        y: .value("Categoría", item.categoria.rawValue)
+                                    )
+                                    .foregroundStyle(by: .value("Categoría", item.categoria.rawValue))
+                                    .cornerRadius(4)
+                                }
                             }
                             .frame(height: 220)
                             .chartLegend(position: .bottom, alignment: .center)

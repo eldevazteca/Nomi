@@ -1,14 +1,14 @@
+import Combine
 import Foundation
 
-@Observable
-class AgregarViewModel {
-    var titulo = ""
-    var monto = ""
-    var tipo: TipoTransaccion = .gasto
-    var categoria: Categoria = .otros
-    var fecha = Date.now
-    var nota = ""
-    var mostrarConfirmacion = false
+class AgregarViewModel: ObservableObject {
+    @Published var titulo = ""
+    @Published var monto = ""
+    @Published var tipo: TipoTransaccion = .gasto
+    @Published var categoria: Categoria = .otros
+    @Published var fecha = Date.now
+    @Published var nota = ""
+    @Published var mostrarConfirmacion = false
 
     var montoValido: Bool {
         !titulo.isEmpty && Double(monto) != nil

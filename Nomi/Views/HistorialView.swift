@@ -5,25 +5,41 @@
 //  Created by Edwin Yael Jimenez Serrano on 11/06/26.
 //
 
-import SwiftData
 import SwiftUI
 
 struct HistorialView: View {
-    @Query(sort: \Transaccion.fecha, order: .reverse) private var transacciones: [Transaccion]
-    @Environment(\.modelContext) private var modelContext
+    @EnvironmentObject private var persistencia: PersistenciaManager
+
+    private var transaccionesOrdenadas: [Transaccion] {
+        persistencia.transacciones.sorted { $0.fecha > $1.fecha }
+    }
 
     var body: some View {
         NavigationStack {
             Group {
-                if transacciones.isEmpty {
-                    ContentUnavailableView(
-                        "Sin transacciones",
-                        systemImage: "tray.fill",
-                        description: Text("Agrega tu primer ingreso o gasto")
-                    )
+                if persistencia.transacciones.isEmpty {
+                    if #available(iOS 17, *) {
+                        ContentUnavailableView(
+                            "Sin transacciones",
+                            systemImage: "tray.fill",
+                            description: Text("Agrega tu primer ingreso o gasto")
+                        )
+                    } else {
+                        VStack(spacing: 12) {
+                            Image(systemName: "tray.fill")
+                                .font(.system(size: 48))
+                                .foregroundStyle(.secondary)
+                            Text("Sin transacciones")
+                                .font(.title2)
+                                .foregroundStyle(.primary)
+                            Text("Agrega tu primer ingreso o gasto")
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
                 } else {
                     List {
-                        ForEach(transacciones) { transaccion in
+                        ForEach(transaccionesOrdenadas) { transaccion in
                             FilaTransaccionView(transaccion: transaccion)
                         }
                         .onDelete(perform: eliminar)
@@ -38,8 +54,6 @@ struct HistorialView: View {
     }
 
     private func eliminar(offsets: IndexSet) {
-        for index in offsets {
-            modelContext.delete(transacciones[index])
-        }
+        persistencia.eliminar(offsets: offsets, from: transaccionesOrdenadas)
     }
 }

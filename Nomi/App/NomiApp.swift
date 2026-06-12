@@ -5,15 +5,16 @@
 //  Created by Edwin Yael Jimenez Serrano on 11/06/26.
 //
 
-import SwiftData
 import SwiftUI
 
 @main
 struct NomiApp: App {
+    @StateObject private var persistencia = PersistenciaManager()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(persistencia)
         }
-        .modelContainer(for: Transaccion.self)
     }
 }
