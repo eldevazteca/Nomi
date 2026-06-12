@@ -1,0 +1,20 @@
+#
+//  .swiftlint.yml
+//  Nomi
+//
+//  Created by Edwin Yael Jimenez Serrano on 12/06/26.
+//
+
+disabled_rules:
+  - trailing_whitespace
+
+opt_in_rules:
+  - empty_count
+  - explicit_init
+
+line_length:
+  warning: 120
+  error: 150
+
+type_name:
+  min_length: 3
