@@ -1,6 +1,6 @@
 # Nomi
 
-Control de ingresos y gastos personal. App nativa para iOS construida con SwiftUI y SwiftData.
+Control de ingresos y gastos personal. App nativa para iOS construida con SwiftUI, compatible con iOS 16+.
 
 ## Funcionalidades
 
@@ -11,7 +11,7 @@ Control de ingresos y gastos personal. App nativa para iOS construida con SwiftU
 
 ## Requisitos
 
-- iOS 18.0+
+- iOS 16.0+
 - Xcode 16+
 - Swift 5.0+
 
@@ -25,9 +25,9 @@ Control de ingresos y gastos personal. App nativa para iOS construida con SwiftU
 ## Arquitectura
 
 - **SwiftUI** — UI declarativa
-- **SwiftData** — Persistencia nativa
+- **PersistenciaManager** — Persistencia mediante JSON en disco, compatible con iOS 16+
 - **MVVM** — Vistas con ViewModels para lógica de negocio
-- **Swift Charts** — Gráfica de donut para gastos por categoría
+- **Swift Charts** — Gráfica de gastos por categoría (donut en iOS 17+, barras en iOS 16)
 - **NavigationStack** + **TabView** — Navegación
 
 ### Estructura del proyecto
@@ -35,10 +35,11 @@ Control de ingresos y gastos personal. App nativa para iOS construida con SwiftU
 ```
 Nomi/
 ├── App/
-│   ├── NomiApp.swift          # Entry point con SwiftData container
+│   ├── NomiApp.swift          # Entry point con PersistenciaManager como environmentObject
 │   └── ContentView.swift      # TabView principal (Inicio, Agregar, Historial)
 ├── Models/
-│   └── Transaccion.swift       # @Model class con TipoTransaccion y Categoria
+│   ├── Transaccion.swift       # Modelo Codable + Identifiable con TipoTransaccion y Categoria
+│   └── PersistenciaManager.swift # Gestor de persistencia JSON (ObservableObject)
 ├── ViewModels/
 │   ├── InicioViewModel.swift   # Lógica de dashboard (balances, filtros, agrupación)
 │   └── AgregarViewModel.swift  # Lógica de formulario (validación, creación)

@@ -6,7 +6,6 @@
 //
 
 import Foundation
-import SwiftData
 
 enum TipoTransaccion: String, Codable, CaseIterable {
     case ingreso = "Ingreso"
@@ -31,9 +30,8 @@ enum Categoria: String, Codable, CaseIterable {
     }
 }
 
-@Model
-class Transaccion {
-    var id: UUID
+final class Transaccion: Codable, Identifiable {
+    let id: UUID
     var titulo: String
     var monto: Double
     var tipo: TipoTransaccion
