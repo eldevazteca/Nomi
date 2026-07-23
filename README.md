@@ -80,4 +80,4 @@ swiftformat .
 
 ## Licencia
 
-© 2026 Edwin Yael Jimenez Serrano
+© 2026 eldevazteca
